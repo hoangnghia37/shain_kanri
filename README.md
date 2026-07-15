@@ -1,5 +1,7 @@
 
-# 📘 **README.md（HAL名古屋レポート風）— ShainKanri（社員管理システム）**
+# 📘 README.md
+
+ShainKanri（社員管理システム）
 
 ```markdown
 # HAL名古屋  
