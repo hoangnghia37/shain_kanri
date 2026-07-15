@@ -7,8 +7,7 @@ ShainKanri（社員管理システム）
 # HAL名古屋  
 ## JV31 エンドポイントプログラミング（Java）  
 ### 社員管理システム（ShainKanri）  
-#### 作成者：ホアン・チョン・ギア（Hoang Trong Nghia）  
-#### 学籍番号：NHS40584  
+#### 作成者：ホアン・チョン・ギア（Hoang Trong Nghia）   
 ---
 
 ## 1. 概要（Overview）
